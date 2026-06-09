@@ -1,0 +1,11 @@
+{
+  "pythonVersion": "3.13",
+  "pythonPlatform": "Windows",
+  "venvPath": "C:\\Users\\canbe\\AppData\\Local\\Programs\\Python\\Python313",
+  "pythonPath": "C:\\Users\\canbe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "extraPaths": [
+    "C:\\Users\\canbe\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages"
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingModuleSource": "none"
+}
